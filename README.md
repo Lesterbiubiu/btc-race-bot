@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/Lesterbiubiu/btc-race-bot/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/Lesterbiubiu/btc-race-bot/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+
 # BTC Scalp Race Bot — make.fun `btc-race-4h-20261201-1000`
 
 A trading bot for the make.fun BTC scalp race: it trades Coinbase Wrapped BTC
